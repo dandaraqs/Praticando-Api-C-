@@ -26,4 +26,16 @@ internal class LinqFilter
         }
     }
 
+    public static void FiltrarMusicaArtista(List<Musica> musicas, string artista)
+    {
+        var musicasDoArtista = musicas.Where(musica => musica.Artista!.Equals(artista))
+                                       .Distinct()
+                                       .ToList();
+        Console.WriteLine(artista);
+        foreach(var musica in musicasDoArtista)
+        {
+            Console.WriteLine($"-- {musica.Nome}");
+        }
+    }
+
 }
