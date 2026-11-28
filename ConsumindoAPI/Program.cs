@@ -15,7 +15,7 @@ using (HttpClient cliente = new HttpClient())
             musicasPreferidasDandara.AdicionarMusicasFavoritas(musicas[99]);
             musicasPreferidasDandara.AdicionarMusicasFavoritas(musicas[786]);
             musicasPreferidasDandara.AdicionarMusicasFavoritas(musicas[1980]);
-            musicas[786].ExibirDetalhesDaMusica();
+            musicas[1222].ExibirDetalhesDaMusica();
     }
     catch (Exception ex)
     {
