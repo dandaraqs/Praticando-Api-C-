@@ -50,11 +50,11 @@ internal class LinqFilter
 
     public static void FiltrarMusicaTonalidadeDoSustenido(List<Musica> musicas)
     {
-        var musicasDoSustenido = musicas.Where(musica => musica.Key == 2);
+        var musicasDoSustenido = musicas.Where(musica => musica.Key == 2).Select(musica => musica.Nome).ToList();
         Console.WriteLine($"Músicas na tonalidade C#:");
         foreach(var musica in musicasDoSustenido)
         {
-            Console.WriteLine(musica.Nome);
+            Console.WriteLine(musica);
         }
     }
 
