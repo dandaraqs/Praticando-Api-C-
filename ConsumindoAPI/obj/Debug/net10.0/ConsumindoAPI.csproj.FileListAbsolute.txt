@@ -12,3 +12,4 @@ C:\Users\Usuario\Desktop\pratica-C#\ConsumindoAPI\ConsumindoAPI\obj\Debug\net10.
 C:\Users\Usuario\Desktop\pratica-C#\ConsumindoAPI\ConsumindoAPI\obj\Debug\net10.0\ConsumindoAPI.pdb
 C:\Users\Usuario\Desktop\pratica-C#\ConsumindoAPI\ConsumindoAPI\obj\Debug\net10.0\ConsumindoAPI.genruntimeconfig.cache
 C:\Users\Usuario\Desktop\pratica-C#\ConsumindoAPI\ConsumindoAPI\obj\Debug\net10.0\ref\ConsumindoAPI.dll
+C:\Users\Usuario\Desktop\pratica-C#\ConsumindoAPI\ConsumindoAPI\obj\Debug\net10.0\ConsumindoAPI.sourcelink.json
