@@ -38,4 +38,24 @@ internal class LinqFilter
         }
     }
 
+    public static void FiltrarMusicaTonalidade(List<Musica> musicas, string tonalidade)
+    {
+        var musicasNaTonalidade = musicas.Where(musica => musica.Tonalidade.Equals(tonalidade)).Distinct().ToList();
+        Console.WriteLine($"Músicas na tonalidade {tonalidade}:");
+        foreach(var musica in musicasNaTonalidade)
+        {
+            Console.WriteLine(musica.Nome);
+        }
+    }
+
+    public static void FiltrarMusicaTonalidadeDoSustenido(List<Musica> musicas)
+    {
+        var musicasDoSustenido = musicas.Where(musica => musica.Key == 2);
+        Console.WriteLine($"Músicas na tonalidade C#:");
+        foreach(var musica in musicasDoSustenido)
+        {
+            Console.WriteLine(musica.Nome);
+        }
+    }
+
 }
