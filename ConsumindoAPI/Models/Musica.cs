@@ -12,12 +12,15 @@ public class Musica
     public int Duracao {get; set;}
     [JsonPropertyName("genre")]
     public string? Genero {get; set;}
+    [JsonPropertyName("key")]
+    public int Tonalidade {get;}
 
     public void ExibirDetalhesDaMusica()
-    {
+    {   List<string> Tonalidades = ["C", "C#", "D", "D#", "E", "F"];
         Console.WriteLine($"Artista: {Artista}");
         Console.WriteLine($"Nome: {Nome}");
         Console.WriteLine($"Duração em segundos: {Duracao/1000}");
         Console.WriteLine($"Gênero Musical: {Genero}");
+        Console.WriteLine($"Tonalidade: {Tonalidades[Tonalidade]}");
     }
 }

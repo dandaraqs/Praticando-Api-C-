@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsumindoAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1745fceda44558d2b4c4e888a11fec24c02e024")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8d3cc17e75d026c9fb33ddf2400277387499bfb")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsumindoAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsumindoAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
