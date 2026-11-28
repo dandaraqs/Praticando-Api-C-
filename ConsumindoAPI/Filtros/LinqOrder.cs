@@ -16,5 +16,6 @@ internal class LinqOrder
         {
             Console.WriteLine($"--{artista}");
         }
+        Console.WriteLine("");
     }
 }
